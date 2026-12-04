@@ -45,3 +45,10 @@ After the first setup, every push to GitHub `main` is picked up within 15 minute
 ```bash
 sudo systemctl start cartheur-ai-update.service
 ```
+
+If `deploy/update-site.py` itself changes, update the installed copy before starting the service:
+
+```bash
+sudo install -o root -g root -m 0755 deploy/update-site.py /usr/local/lib/cartheur-ai/update-site.py
+sudo systemctl start cartheur-ai-update.service
+```

@@ -11,7 +11,7 @@ REPOSITORY = STATE / "repository.git"
 RELEASES = STATE / "releases"
 CURRENT = STATE / "current"
 REMOTE = "https://github.com/dotpoly/cartheur-ai.git"
-ROOT_FILES = {"index.html", "llms.txt", "robots.txt", "sitemap.xml"}
+ROOT_FILES = {"favicon.svg", "index.html", "llms.txt", "robots.txt", "sitemap.xml"}
 MEDIA_TYPES = {".avif", ".css", ".gif", ".ico", ".jpeg", ".jpg", ".js", ".png", ".svg", ".webp", ".woff", ".woff2"}
 
 def git(*args, **kwargs):
