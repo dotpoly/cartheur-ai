@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#12292d"/><circle cx="32" cy="32" r="18" fill="#ef765e"/><path d="M16 32h32M32 16v32" stroke="#f5f2ea" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130">
+  <title>Cartheur AI</title>
+  <rect width="130" height="130" fill="#111311"/>
+  <!-- Cartheur mark, drawn to retain the source icon's compact C silhouette. -->
+  <path d="M99 7H63c0 20-11 32-28 32H21v52h14c17 0 28 12 28 32h36V94H66c-14 0-23-9-23-23V59c0-14 9-23 23-23h33V7Z" fill="#28ed9c"/>
+  <path d="M65 51h34v28H65c-8 0-13-5-13-14s5-14 13-14Z" fill="#111311"/>
+  <!-- A single signal sparkle: intentional, quiet, and still clear at 16 px. -->
+  <path d="m109 19 2.4 6.6L118 28l-6.6 2.4L109 37l-2.4-6.6L100 28l6.6-2.4L109 19Z" fill="#dcfff0"/>
+</svg>
