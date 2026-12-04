@@ -58,7 +58,7 @@ def main():
         if previous == RELEASES / remote_head:
             return
     if not REPOSITORY.exists():
-        git("init", "--bare", "--quiet")
+        git("init", "--bare", "--quiet", "--object-format=sha256")
     git("fetch", "--quiet", "--depth=1", "--no-tags", REMOTE, "refs/heads/main")
     commit = git("rev-parse", "--verify", "FETCH_HEAD^{commit}", stdout=subprocess.PIPE).stdout.decode().strip()
     RELEASES.mkdir(exist_ok=True)
