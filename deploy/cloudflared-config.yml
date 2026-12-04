@@ -1,0 +1,9 @@
+tunnel: <TUNNEL-UUID>
+credentials-file: /home/cartheur/.cloudflared/<TUNNEL-UUID>.json
+
+ingress:
+  - hostname: cartheur.ai
+    service: http://127.0.0.1:8082
+  - hostname: www.cartheur.ai
+    service: http://127.0.0.1:8082
+  - service: http_status:404
