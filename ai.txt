@@ -1,0 +1,5 @@
+# Cartheur AI
+
+Cartheur AI is the public thesis and map for a working constellation of local computing, machine intelligence, embodied companions, and responsible realization.
+
+Constellation context: https://cartheur.com/pages/constellation/
